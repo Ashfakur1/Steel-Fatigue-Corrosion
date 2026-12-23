@@ -1,0 +1,22 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB pit_a2p0_r1p0_n3_f0p25_s350
+Abaqus 2023
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 5 tokens from Flexnet server localhost.
+<9994 out of 9999 licenses remain available>.
+Begin Analysis Input File Processor
+12/16/2026 11:30:35 AM
+Run pre.exe
+12/16/2026 11:30:48 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+12/16/2026 11:30:48 AM
+Run standard.exe
+12/16/2026 11:38:00 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+12/16/2026 11:38:01 AM
+Run SMASimUtility.exe
+12/16/2026 11:38:03 AM
+End SIM Wrap-up
+Abaqus JOB pit_a2p0_r1p0_n3_f0p25_s350 COMPLETED
