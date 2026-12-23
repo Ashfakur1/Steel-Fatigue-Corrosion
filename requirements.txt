@@ -1,0 +1,20 @@
+# IMPORTANT: torch is required.
+# 3_train_models.py imports PyTorch at startup; install everything below before running the pipeline.
+#scipy is required, not optional.
+# 4_reanalysis.py uses it for the censored (Tobit) runs of the S-N fits;
+# pandas is required by the round-3 extras section of 4_reanalysis.py
+# Install with:
+#   pip install --break-system-packages -r requirements.txt
+#
+# NOTE: torch was verified with the CPU build from the PyTorch index:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+#
+# OPTIONAL Install:
+#   pip install playwright  &&  playwright install chromium
+
+numpy==2.1.3
+scipy==1.14.1
+matplotlib==3.9.2
+torch==2.15.0
+openpyxl==3.1.5
+pandas==2.2.3

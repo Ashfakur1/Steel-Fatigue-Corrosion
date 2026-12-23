@@ -1,0 +1,517 @@
+[pit_a0p5_r0p5_n1_f0p25_s350] job start: a=0.50 r=0.50 n=1 (cut depth 0.50 mm)
+[pit_a0p5_r0p5_n1_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r0p5_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r0p5_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r0p5_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r0p5_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r0p5_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r0p5_n1_f0p25_s350] final: volume 20000.0 -> 19999.6073009
+[pit_a0p5_r0p5_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r0p5_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19999.6073009 -> 19999.6447319 (corner singularity removed)
+[pit_a0p5_r0p5_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 136826 elements, 196434 nodes
+[pit_a0p5_r0p5_n3_f0p25_s350] job start: a=0.50 r=0.50 n=3 (cut depth 0.50 mm)
+[pit_a0p5_r0p5_n3_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r0p5_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r0p5_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r0p5_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r0p5_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r0p5_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r0p5_n3_f0p25_s350] final: volume 20000.0 -> 19998.8219028
+[pit_a0p5_r0p5_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r0p5_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19998.8219028 -> 19998.9341956 (corner singularity removed)
+[pit_a0p5_r0p5_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 168543 elements, 240760 nodes
+[pit_a0p5_r1p0_n1_f0p25_s350] job start: a=0.50 r=1.00 n=1 (cut depth 0.50 mm)
+[pit_a0p5_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19998.4292037
+[pit_a0p5_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19998.4292037 -> 19998.5087716 (corner singularity removed)
+[pit_a0p5_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 139548 elements, 200294 nodes
+[pit_a0p5_r1p0_n3_f0p25_s350] job start: a=0.50 r=1.00 n=3 (cut depth 0.50 mm)
+[pit_a0p5_r1p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r1p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r1p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r1p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r1p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r1p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r1p0_n3_f0p25_s350] final: volume 20000.0 -> 19995.287611
+[pit_a0p5_r1p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r1p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19995.287611 -> 19995.5263148 (corner singularity removed)
+[pit_a0p5_r1p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 181836 elements, 259315 nodes
+[pit_a0p5_r2p0_n1_f0p25_s350] job start: a=0.50 r=2.00 n=1 (cut depth 0.50 mm)
+[pit_a0p5_r2p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r2p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r2p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r2p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r2p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r2p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r2p0_n1_f0p25_s350] final: volume 20000.0 -> 19993.7168147
+[pit_a0p5_r2p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r2p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19993.7168147 -> 19993.8806566 (corner singularity removed)
+[pit_a0p5_r2p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 157031 elements, 224849 nodes
+[pit_a0p5_r2p0_n3_f0p25_s350] job start: a=0.50 r=2.00 n=3 (cut depth 0.50 mm)
+[pit_a0p5_r2p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r2p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r2p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r2p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r2p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r2p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r2p0_n3_f0p25_s350] final: volume 20000.0 -> 19981.1529985
+[pit_a0p5_r2p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r2p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19981.1529985 -> 19981.6458156 (corner singularity removed)
+[pit_a0p5_r2p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 207095 elements, 295039 nodes
+[pit_a1p0_r0p5_n1_f0p25_s350] job start: a=1.00 r=0.50 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r0p5_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r0p5_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r0p5_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r0p5_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r0p5_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r0p5_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r0p5_n1_f0p25_s350] final: volume 20000.0 -> 19999.2146018
+[pit_a1p0_r0p5_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r0p5_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19999.2146018 -> 19999.2520328 (corner singularity removed)
+[pit_a1p0_r0p5_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 137310 elements, 197112 nodes
+[pit_a1p0_r0p5_n3_f0p25_s350] job start: a=1.00 r=0.50 n=3 (cut depth 1.00 mm)
+[pit_a1p0_r0p5_n3_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r0p5_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r0p5_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r0p5_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r0p5_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r0p5_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r0p5_n3_f0p25_s350] final: volume 20000.0 -> 19997.6438055
+[pit_a1p0_r0p5_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r0p5_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19997.6438055 -> 19997.7560984 (corner singularity removed)
+[pit_a1p0_r0p5_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 172089 elements, 245610 nodes
+[pit_a1p0_r1p0_n1_f0p25_s350] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19996.8584073
+[pit_a1p0_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pit_a1p0_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pit_a1p0_r1p0_n3_f0p25_s350] job start: a=1.00 r=1.00 n=3 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r1p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n3_f0p25_s350] final: volume 20000.0 -> 19990.575222
+[pit_a1p0_r1p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19990.575222 -> 19990.8139258 (corner singularity removed)
+[pit_a1p0_r1p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 185678 elements, 264723 nodes
+[pit_a1p0_r2p0_n1_f0p25_s350] job start: a=1.00 r=2.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r2p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r2p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r2p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r2p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r2p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r2p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r2p0_n1_f0p25_s350] final: volume 20000.0 -> 19987.4336294
+[pit_a1p0_r2p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r2p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19987.4336294 -> 19987.5974712 (corner singularity removed)
+[pit_a1p0_r2p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 157687 elements, 225917 nodes
+[pit_a1p0_r2p0_n3_f0p25_s350] job start: a=1.00 r=2.00 n=3 (cut depth 1.00 mm)
+[pit_a1p0_r2p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r2p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r2p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r2p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r2p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r2p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r2p0_n3_f0p25_s350] final: volume 20000.0 -> 19962.3034426
+[pit_a1p0_r2p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r2p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19962.3034426 -> 19962.7962597 (corner singularity removed)
+[pit_a1p0_r2p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 215980 elements, 307480 nodes
+[pit_a2p0_r0p5_n1_f0p25_s350] job start: a=2.00 r=0.50 n=1 (cut depth 2.00 mm)
+[pit_a2p0_r0p5_n1_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r0p5_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r0p5_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r0p5_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r0p5_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r0p5_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r0p5_n1_f0p25_s350] final: volume 20000.0 -> 19998.4292037
+[pit_a2p0_r0p5_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r0p5_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19998.4292037 -> 19998.4666346 (corner singularity removed)
+[pit_a2p0_r0p5_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 138325 elements, 198551 nodes
+[pit_a2p0_r0p5_n3_f0p25_s350] job start: a=2.00 r=0.50 n=3 (cut depth 2.00 mm)
+[pit_a2p0_r0p5_n3_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r0p5_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r0p5_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r0p5_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r0p5_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r0p5_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r0p5_n3_f0p25_s350] final: volume 20000.0 -> 19995.287611
+[pit_a2p0_r0p5_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r0p5_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19995.287611 -> 19995.3999039 (corner singularity removed)
+[pit_a2p0_r0p5_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 181025 elements, 257812 nodes
+[pit_a2p0_r1p0_n1_f0p25_s350] job start: a=2.00 r=1.00 n=1 (cut depth 2.00 mm)
+[pit_a2p0_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19993.7168147
+[pit_a2p0_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19993.7168147 -> 19993.7963826 (corner singularity removed)
+[pit_a2p0_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 142503 elements, 204515 nodes
+[pit_a2p0_r1p0_n3_f0p25_s350] job start: a=2.00 r=1.00 n=3 (cut depth 2.00 mm)
+[pit_a2p0_r1p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r1p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r1p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r1p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r1p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r1p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r1p0_n3_f0p25_s350] final: volume 20000.0 -> 19981.1504441
+[pit_a2p0_r1p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r1p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19981.1504441 -> 19981.3891478 (corner singularity removed)
+[pit_a2p0_r1p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 196727 elements, 280040 nodes
+[pit_a2p0_r2p0_n1_f0p25_s350] job start: a=2.00 r=2.00 n=1 (cut depth 2.00 mm)
+[pit_a2p0_r2p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r2p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r2p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r2p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r2p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r2p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r2p0_n1_f0p25_s350] final: volume 20000.0 -> 19974.8672588
+[pit_a2p0_r2p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r2p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19974.8672588 -> 19975.0311006 (corner singularity removed)
+[pit_a2p0_r2p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 171445 elements, 244611 nodes
+[pit_a2p0_r2p0_n3_f0p25_s350] job start: a=2.00 r=2.00 n=3 (cut depth 2.00 mm)
+[pit_a2p0_r2p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r2p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r2p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r2p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r2p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r2p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r2p0_n3_f0p25_s350] final: volume 20000.0 -> 19924.6043307
+[pit_a2p0_r2p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r2p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19924.6043307 -> 19925.0971478 (corner singularity removed)
+[pit_a2p0_r2p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 242011 elements, 343363 nodes
+[pit_a1p0_r1p0_n1_f0p25_s350] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19996.8584073
+[pit_a1p0_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pit_a1p0_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pit_a1p0_r1p0_n1_f0p25_s175] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n1_f0p25_s175] abaqus version: 2307
+[pit_a1p0_r1p0_n1_f0p25_s175] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n1_f0p25_s175] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n1_f0p25_s175] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n1_f0p25_s175] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n1_f0p25_s175] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n1_f0p25_s175] final: volume 20000.0 -> 19996.8584073
+[pit_a1p0_r1p0_n1_f0p25_s175] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n1_f0p25_s175] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pit_a1p0_r1p0_n1_f0p25_s175] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] mesh (C3D10/TET, global seed 1.00): 129506 elements, 186128 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] mesh (C3D10/TET, global seed 1.00): 170826 elements, 244637 nodes
+[pit_a0p5_r0p5_n1_f0p25_s350] job start: a=0.50 r=0.50 n=1 (cut depth 0.50 mm)
+[pit_a0p5_r0p5_n1_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r0p5_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r0p5_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r0p5_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r0p5_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r0p5_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r0p5_n1_f0p25_s350] final: volume 20000.0 -> 19999.6073009
+[pit_a0p5_r0p5_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r0p5_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19999.6073009 -> 19999.6447319 (corner singularity removed)
+[pit_a0p5_r0p5_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 136826 elements, 196434 nodes
+[pit_a0p5_r0p5_n3_f0p25_s350] job start: a=0.50 r=0.50 n=3 (cut depth 0.50 mm)
+[pit_a0p5_r0p5_n3_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r0p5_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r0p5_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r0p5_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r0p5_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r0p5_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r0p5_n3_f0p25_s350] final: volume 20000.0 -> 19998.8219028
+[pit_a0p5_r0p5_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r0p5_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19998.8219028 -> 19998.9341956 (corner singularity removed)
+[pit_a0p5_r0p5_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 168543 elements, 240760 nodes
+[pit_a0p5_r1p0_n1_f0p25_s350] job start: a=0.50 r=1.00 n=1 (cut depth 0.50 mm)
+[pit_a0p5_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19998.4292037
+[pit_a0p5_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19998.4292037 -> 19998.5087716 (corner singularity removed)
+[pit_a0p5_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 139548 elements, 200294 nodes
+[pit_a0p5_r1p0_n3_f0p25_s350] job start: a=0.50 r=1.00 n=3 (cut depth 0.50 mm)
+[pit_a0p5_r1p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r1p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r1p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r1p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r1p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r1p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r1p0_n3_f0p25_s350] final: volume 20000.0 -> 19995.287611
+[pit_a0p5_r1p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r1p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19995.287611 -> 19995.5263148 (corner singularity removed)
+[pit_a0p5_r1p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 181836 elements, 259315 nodes
+[pit_a0p5_r2p0_n1_f0p25_s350] job start: a=0.50 r=2.00 n=1 (cut depth 0.50 mm)
+[pit_a0p5_r2p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r2p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r2p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r2p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r2p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r2p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r2p0_n1_f0p25_s350] final: volume 20000.0 -> 19993.7168147
+[pit_a0p5_r2p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r2p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19993.7168147 -> 19993.8806566 (corner singularity removed)
+[pit_a0p5_r2p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 157031 elements, 224849 nodes
+[pit_a0p5_r2p0_n3_f0p25_s350] job start: a=0.50 r=2.00 n=3 (cut depth 0.50 mm)
+[pit_a0p5_r2p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a0p5_r2p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a0p5_r2p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a0p5_r2p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a0p5_r2p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a0p5_r2p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a0p5_r2p0_n3_f0p25_s350] final: volume 20000.0 -> 19981.1529985
+[pit_a0p5_r2p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a0p5_r2p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19981.1529985 -> 19981.6458156 (corner singularity removed)
+[pit_a0p5_r2p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 207095 elements, 295039 nodes
+[pit_a1p0_r0p5_n1_f0p25_s350] job start: a=1.00 r=0.50 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r0p5_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r0p5_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r0p5_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r0p5_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r0p5_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r0p5_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r0p5_n1_f0p25_s350] final: volume 20000.0 -> 19999.2146018
+[pit_a1p0_r0p5_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r0p5_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19999.2146018 -> 19999.2520328 (corner singularity removed)
+[pit_a1p0_r0p5_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 137310 elements, 197112 nodes
+[pit_a1p0_r0p5_n3_f0p25_s350] job start: a=1.00 r=0.50 n=3 (cut depth 1.00 mm)
+[pit_a1p0_r0p5_n3_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r0p5_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r0p5_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r0p5_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r0p5_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r0p5_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r0p5_n3_f0p25_s350] final: volume 20000.0 -> 19997.6438055
+[pit_a1p0_r0p5_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r0p5_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19997.6438055 -> 19997.7560984 (corner singularity removed)
+[pit_a1p0_r0p5_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 172089 elements, 245610 nodes
+[pit_a1p0_r1p0_n1_f0p25_s350] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19996.8584073
+[pit_a1p0_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pit_a1p0_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pit_a1p0_r1p0_n3_f0p25_s350] job start: a=1.00 r=1.00 n=3 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r1p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n3_f0p25_s350] final: volume 20000.0 -> 19990.575222
+[pit_a1p0_r1p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19990.575222 -> 19990.8139258 (corner singularity removed)
+[pit_a1p0_r1p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 185678 elements, 264723 nodes
+[pit_a1p0_r2p0_n1_f0p25_s350] job start: a=1.00 r=2.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r2p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r2p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r2p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r2p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r2p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r2p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r2p0_n1_f0p25_s350] final: volume 20000.0 -> 19987.4336294
+[pit_a1p0_r2p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r2p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19987.4336294 -> 19987.5974712 (corner singularity removed)
+[pit_a1p0_r2p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 157687 elements, 225917 nodes
+[pit_a1p0_r2p0_n3_f0p25_s350] job start: a=1.00 r=2.00 n=3 (cut depth 1.00 mm)
+[pit_a1p0_r2p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r2p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r2p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r2p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r2p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r2p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r2p0_n3_f0p25_s350] final: volume 20000.0 -> 19962.3034426
+[pit_a1p0_r2p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r2p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19962.3034426 -> 19962.7962597 (corner singularity removed)
+[pit_a1p0_r2p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 215980 elements, 307480 nodes
+[pit_a2p0_r0p5_n1_f0p25_s350] job start: a=2.00 r=0.50 n=1 (cut depth 2.00 mm)
+[pit_a2p0_r0p5_n1_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r0p5_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r0p5_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r0p5_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r0p5_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r0p5_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r0p5_n1_f0p25_s350] final: volume 20000.0 -> 19998.4292037
+[pit_a2p0_r0p5_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r0p5_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19998.4292037 -> 19998.4666346 (corner singularity removed)
+[pit_a2p0_r0p5_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 138325 elements, 198551 nodes
+[pit_a2p0_r0p5_n3_f0p25_s350] job start: a=2.00 r=0.50 n=3 (cut depth 2.00 mm)
+[pit_a2p0_r0p5_n3_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r0p5_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r0p5_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r0p5_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r0p5_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r0p5_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r0p5_n3_f0p25_s350] final: volume 20000.0 -> 19995.287611
+[pit_a2p0_r0p5_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r0p5_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19995.287611 -> 19995.3999039 (corner singularity removed)
+[pit_a2p0_r0p5_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 181025 elements, 257812 nodes
+[pit_a2p0_r1p0_n1_f0p25_s350] job start: a=2.00 r=1.00 n=1 (cut depth 2.00 mm)
+[pit_a2p0_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19993.7168147
+[pit_a2p0_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19993.7168147 -> 19993.7963826 (corner singularity removed)
+[pit_a2p0_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 142503 elements, 204515 nodes
+[pit_a2p0_r1p0_n3_f0p25_s350] job start: a=2.00 r=1.00 n=3 (cut depth 2.00 mm)
+[pit_a2p0_r1p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r1p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r1p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r1p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r1p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r1p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r1p0_n3_f0p25_s350] final: volume 20000.0 -> 19981.1504441
+[pit_a2p0_r1p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r1p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19981.1504441 -> 19981.3891478 (corner singularity removed)
+[pit_a2p0_r1p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 196727 elements, 280040 nodes
+[pit_a2p0_r2p0_n1_f0p25_s350] job start: a=2.00 r=2.00 n=1 (cut depth 2.00 mm)
+[pit_a2p0_r2p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r2p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r2p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r2p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r2p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r2p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r2p0_n1_f0p25_s350] final: volume 20000.0 -> 19974.8672588
+[pit_a2p0_r2p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r2p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19974.8672588 -> 19975.0311006 (corner singularity removed)
+[pit_a2p0_r2p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 171445 elements, 244611 nodes
+[pit_a2p0_r2p0_n3_f0p25_s350] job start: a=2.00 r=2.00 n=3 (cut depth 2.00 mm)
+[pit_a2p0_r2p0_n3_f0p25_s350] abaqus version: 2307
+[pit_a2p0_r2p0_n3_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a2p0_r2p0_n3_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a2p0_r2p0_n3_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a2p0_r2p0_n3_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a2p0_r2p0_n3_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a2p0_r2p0_n3_f0p25_s350] final: volume 20000.0 -> 19924.6043307
+[pit_a2p0_r2p0_n3_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a2p0_r2p0_n3_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19924.6043307 -> 19925.0971478 (corner singularity removed)
+[pit_a2p0_r2p0_n3_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 242011 elements, 343363 nodes
+[pit_a1p0_r1p0_n1_f0p25_s350] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n1_f0p25_s350] abaqus version: 2307
+[pit_a1p0_r1p0_n1_f0p25_s350] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n1_f0p25_s350] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n1_f0p25_s350] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n1_f0p25_s350] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n1_f0p25_s350] final: volume 20000.0 -> 19996.8584073
+[pit_a1p0_r1p0_n1_f0p25_s350] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n1_f0p25_s350] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pit_a1p0_r1p0_n1_f0p25_s350] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pit_a1p0_r1p0_n1_f0p25_s175] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pit_a1p0_r1p0_n1_f0p25_s175] abaqus version: 2307
+[pit_a1p0_r1p0_n1_f0p25_s175] has Model.PartFromBooleanCut: False
+[pit_a1p0_r1p0_n1_f0p25_s175] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pit_a1p0_r1p0_n1_f0p25_s175] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pit_a1p0_r1p0_n1_f0p25_s175] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pit_a1p0_r1p0_n1_f0p25_s175] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pit_a1p0_r1p0_n1_f0p25_s175] final: volume 20000.0 -> 19996.8584073
+[pit_a1p0_r1p0_n1_f0p25_s175] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pit_a1p0_r1p0_n1_f0p25_s175] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pit_a1p0_r1p0_n1_f0p25_s175] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p5] mesh (C3D10/TET, global seed 1.00): 129506 elements, 186128 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p25] mesh (C3D10/TET, global seed 1.00): 140578 elements, 201732 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p125] mesh (C3D10/TET, global seed 1.00): 170826 elements, 244637 nodes
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] job start: a=1.00 r=1.00 n=1 (cut depth 1.00 mm)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] abaqus version: 2307
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] has Model.PartFromBooleanCut: False
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] InstanceFromBooleanCut signature: name,instanceToBeCut,cuttingInstances <,originalInstances>
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] CutExtrude signature: sketchPlane,sketchPlaneSide,sketchUpEdge,sketchOrientation,sketch <,depth,upToFace,draftAngle,pitch,flipExtrudeDirection>) -> This method creates an additional Feature object by extruding the given ConstrainedSketch object by the given depth and cutting away material in the solid and shell regions of the part. The ConstrainedSketch object must define a closed profile. The CutExtrude method creates a blind cut (using depth),an up-to-face cut (using upToFace),or a through-all cut (if depth and upToFace are not specified
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] boolean: probed signature (name,instanceToBeCut,cuttingInstances <,originalInstances>)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] boolean cut ok via positional(name, cutters, original) (dependent OFF/OFF)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] final: volume 20000.0 -> 19996.8584073
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] Round signature: radius,edgeList,vertexList) -> This method creates an additional Feature object by rounding (filleting
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] root fillet ok via Round [kw radius, edgeList=tuple(edges)]: rho=0.250 mm, volume 19996.8584073 -> 19996.9379753 (corner singularity removed)
+[pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625] mesh (C3D10/TET, global seed 1.00): 136189 elements, 196045 nodes

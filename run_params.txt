@@ -1,0 +1,9 @@
+1.0
+350.0
+pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625
+0.0625
+E:\Ashfakur\MSC\Thesis\Steel Fatigue PINN\Codes\Results
+3
+1.0
+1
+6.0

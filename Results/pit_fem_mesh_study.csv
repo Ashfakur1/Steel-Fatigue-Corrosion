@@ -1,0 +1,5 @@
+job_name,pit_depth_mm,pit_radius_mm,n_pits,spacing_mm,applied_stress_mpa,mesh_size_mm,root_max_principal_stress_mpa,kt_root,gauge_max_principal_stress_mpa,kt_gauge_max,mean_principal_stress_mpa,fillet_mm,root_found
+pitmesh_a1p0_r1p0_n1_f0p25_rs0p5,1.0000,1.0000,1,6.000,350.0000,0.5000,818.8602,2.33960,818.8602,2.33960,350.3676,0.250,1
+pitmesh_a1p0_r1p0_n1_f0p25_rs0p25,1.0000,1.0000,1,6.000,350.0000,0.2500,826.4078,2.36117,826.4078,2.36117,351.0453,0.250,1
+pitmesh_a1p0_r1p0_n1_f0p25_rs0p125,1.0000,1.0000,1,6.000,350.0000,0.1250,848.8409,2.42526,848.8409,2.42526,354.2472,0.250,1
+pitmesh_a1p0_r1p0_n1_f0p25_rs0p0625,1.0000,1.0000,1,6.000,350.0000,0.0625,858.1703,2.45192,858.1703,2.45192,360.8859,0.250,1

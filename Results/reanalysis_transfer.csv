@@ -1,0 +1,37 @@
+kind,metric,normaliser,held_out,n,rmse,bias,within_x2,ci_lo,ci_hi,within_study_logo,inflation_x
+study_transfer,m_rho_A,raw,Liu2021 Q460D,30,0.5846,0.5482,0.1,,,,
+study_transfer,m_rho_A,raw,Liu2021 Q550E,29,1.0703,-1.0387,0.0,,,,
+study_transfer_pooled,m_rho_A,raw,POOLED,59,0.8584,-0.2318,,0.7673,0.9478,0.3047,2.82
+study_transfer,m_rho_A,f_u,Liu2021 Q460D,30,0.21,0.0528,0.833,,,,
+study_transfer,m_rho_A,f_u,Liu2021 Q550E,29,0.3602,-0.2513,0.586,,,,
+study_transfer_pooled,m_rho_A,f_u,POOLED,59,0.2936,-0.0967,,0.2343,0.351,0.16,1.84
+study_transfer,m_rho_me,raw,Liu2021 Q460D,30,0.5977,0.5681,0.067,,,,
+study_transfer,m_rho_me,raw,Liu2021 Q550E,29,1.0383,-1.0107,0.0,,,,
+study_transfer_pooled,m_rho_me,raw,POOLED,59,0.8435,-0.2079,,0.7604,0.9262,0.3032,2.78
+study_transfer,m_rho_me,f_u,Liu2021 Q460D,30,0.1946,0.0576,0.867,,,,
+study_transfer,m_rho_me,f_u,Liu2021 Q550E,29,0.3355,-0.2369,0.586,,,,
+study_transfer_pooled,m_rho_me,f_u,POOLED,59,0.2731,-0.0872,,0.2179,0.3274,0.1526,1.79
+study_transfer,m_mass_loss,raw,Deng2022 HSW-Deng,105,0.5823,-0.5623,0.019,,,,
+study_transfer,m_mass_loss,raw,Guo2021 Q690D-weld,38,0.4457,0.3564,0.421,,,,
+study_transfer,m_mass_loss,raw,Jiang2018 HSW-Jiang,19,0.1863,-0.0163,0.947,,,,
+study_transfer,m_mass_loss,raw,Lan2018 HSW-Lan,99,0.5214,0.0345,0.313,,,,
+study_transfer,m_mass_loss,raw,Liu2017 HSW-III,24,0.4783,0.4549,0.208,,,,
+study_transfer,m_mass_loss,raw,Liu2021 Q460D,30,0.5828,0.3658,0.433,,,,
+study_transfer,m_mass_loss,raw,Liu2021 Q550E,29,0.598,0.4902,0.379,,,,
+study_transfer,m_mass_loss,raw,Zhou2024 Q420,22,0.0935,0.0499,1.0,,,,
+study_transfer_pooled,m_mass_loss,raw,POOLED,366,0.5147,-0.0141,,0.4886,0.5399,0.4451,1.16
+study_transfer,m_mass_loss,f_u,Deng2022 HSW-Deng,105,0.1753,-0.1155,0.962,,,,
+study_transfer,m_mass_loss,f_u,Guo2021 Q690D-weld,38,0.2322,-0.0476,0.816,,,,
+study_transfer,m_mass_loss,f_u,Jiang2018 HSW-Jiang,19,0.7114,0.6554,0.0,,,,
+study_transfer,m_mass_loss,f_u,Lan2018 HSW-Lan,99,0.515,0.3318,0.394,,,,
+study_transfer,m_mass_loss,f_u,Liu2017 HSW-III,24,0.7665,0.7539,0.0,,,,
+study_transfer,m_mass_loss,f_u,Liu2021 Q460D,30,0.5668,-0.3955,0.433,,,,
+study_transfer,m_mass_loss,f_u,Liu2021 Q550E,29,0.3285,-0.1901,0.483,,,,
+study_transfer,m_mass_loss,f_u,Zhou2024 Q420,22,0.9797,-0.9762,0.0,,,,
+study_transfer_pooled,m_mass_loss,f_u,POOLED,366,0.4935,0.029,,0.4615,0.5275,0.4257,1.16
+study_transfer,m_pit_depth_pct,raw,Jiang2018 HSW-Jiang,18,0.4418,-0.4365,0.0,,,,
+study_transfer,m_pit_depth_pct,raw,Wang2020 HSW-Wang,32,0.3579,0.3373,0.406,,,,
+study_transfer_pooled,m_pit_depth_pct,raw,POOLED,50,0.3902,0.0587,,0.3574,0.4211,0.1607,2.43
+study_transfer,m_pit_depth_pct,f_u,Jiang2018 HSW-Jiang,18,0.3012,-0.2934,0.556,,,,
+study_transfer,m_pit_depth_pct,f_u,Wang2020 HSW-Wang,32,0.241,0.2093,0.75,,,,
+study_transfer_pooled,m_pit_depth_pct,f_u,POOLED,50,0.2643,0.0283,,0.2334,0.2936,0.129,2.05
