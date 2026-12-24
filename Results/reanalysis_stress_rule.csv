@@ -1,0 +1,5 @@
+dataset,steel,entries,reason,min_levels,min_span,level_tolerance
+Soape2012,A36-weld,8,"only 1 distinct stress level(s) (2% clustering), span 1.00 (need >= 3 levels, span >= 1.15)",3,1.15,0.02
+Su2023,EH36-weld,12,"only 5 distinct stress level(s) (2% clustering), span 1.11 (need >= 3 levels, span >= 1.15)",3,1.15,0.02
+Xu2013,Q235-8mm,23,"only 2 distinct stress level(s) (2% clustering), span 1.06 (need >= 3 levels, span >= 1.15)",3,1.15,0.02
+Yang2026,HSW-Yang,21,"only 1 distinct stress level(s) (2% clustering), span 1.00 (need >= 3 levels, span >= 1.15)",3,1.15,0.02

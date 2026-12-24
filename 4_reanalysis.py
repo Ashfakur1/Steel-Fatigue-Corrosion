@@ -4,9 +4,20 @@
                    round-3 revision extras formerly in the separate 5_revision_extras.py,
                    so that the whole re-analysis lives in one script)
 ============================
-FILE CHECK: v2.5 (2026-12-15). This line (line 7) must start with "FILE CHECK".
+FILE CHECK: v2.6 (2026-12-24). This line (line 7) must start with "FILE CHECK".
 If python throws a SyntaxError mentioning non-English text near the top, you are running a
 stale copy -- replace it with this file.
+CHANGELOG v2.6 (additions only; every number of v2.5 is unchanged by a normal run):
+  (1) NEW BLOCK 13, BORROWING VERSUS LOCAL CALIBRATION: how many local specimens of a new system are
+      needed before a model borrowed from the other systems stops helping. It reuses block 3b's
+      eligibility rule, harmonised stress basis and censored (Tobit) fit, so the "borrowed" row
+      reproduces the block-3b transfer RMSE of each held-out system. Four strategies per k:
+      borrowed (k = 0), level shift, shrinkage (empirical-Bayes update of all three coefficients),
+      local only. Local and shrinkage fits use failures only. Results ->
+      Results/reanalysis_borrow_vs_local.csv, Figures/fig_borrow_vs_local.*. Skip with --skip-borrow.
+  (2) Results/reanalysis_stress_rule.csv lists the systems the stress-design rule drops, with the
+      reason and the thresholds, so the paper can report them without copying from the console.
+  (3) --selftest gains three checks for the shrinkage update and the centring used by block 13.
 CHANGELOG v2.5 (corrections to v2.4; all downstream numbers are recomputed by a normal run):
   (1) STRESS-DESIGN RULE: distinct stress levels are now counted with a 2 % clustering tolerance
       (STRESS_LEVEL_TOL). v2.4 rounded to 3 decimals, so Xu2013 (117.00 vs 116.98 MPa ...) counted
@@ -86,11 +97,16 @@ What it does:
       constant) -> Results/reanalysis_pit_pilot.csv. Forward prediction for the pit-metric steels
       becomes available once their specimen geometry is filled into PIT_GEOMETRY from the source
       papers (the code never guesses these values).
+  13. BORROWING VERSUS LOCAL CALIBRATION (v2.6): leave-one-system-out; k random specimens of the
+      held-out system update the model borrowed from the other systems (level shift, shrinkage,
+      or a local-only fit); error on the remaining specimens, median and 90th percentile over
+      random draws -> Results/reanalysis_borrow_vs_local.csv.
 
 Run:
     python 4_reanalysis.py                     # full analysis (CSV -> Results/, figures -> Figures/)
     python 4_reanalysis.py --harmonise         # + cross-material pairs
     python 4_reanalysis.py --skip-extras2      # skip blocks 10-12 (scatter / decomposition / pit pilot)
+    python 4_reanalysis.py --skip-borrow       # skip block 13 (borrowing versus local calibration)
     python 4_reanalysis.py --no-stress-rule    # sensitivity: run without the v2.4/v2.5 stress-design rule
     python 4_reanalysis.py --selftest          # verify the code itself (Tobit, Goodman, LOO)
     python reanalysis.py --data my.csv --include-all --include-low-branch --drop-runouts --no-figs
@@ -252,6 +268,12 @@ Z95 = 1.959964              # two-sided 95% normal quantile (Wilson intervals)
 SCARCE_FRACTIONS = (0.25, 0.5, 0.75)   # real-record learning-curve points (1.0 = full data = the LOGO reference)
 SCARCE_SEEDS = 30           # subsample draws per fraction
 DUP_MARKERS = ('near-duplicate', 'rescaling')   # exclude_reason markers of duplication-flagged rows
+BORROW_METRIC = 'm_mass_loss'        # block 13: same measure and eligibility as block 3b
+BORROW_NORM = 'raw'                 # block 13: same stress basis as the headline transfer table (harmonised range, R=0.5)
+BORROW_KS = (1, 2, 3, 5, 8, 12)     # block 13: number of local specimens drawn from the held-out system
+BORROW_DRAWS = 1000                 # block 13: random draws per (system, k)
+BORROW_SEED = 20261                 # block 13: fixed seed (reproducibility)
+BORROW_VSCALES = (0.25, 4.0)        # block 13 sensitivity: prior variances x0.25 and x4 (shrinkage only)
 SLOPE_IDX = {'none': 1, 'parallel_lin': 2, 'slope_lin': 2, 'parallel_quad': 3, 'full_quad': 3}
 
 PRINTED_EQUATIONS = [
@@ -2794,6 +2816,226 @@ def pit_pilot(subs, mcols, models_out, store, make_figs=True):
 
 
 # =====================================================================
+# 13) BORROWING VERSUS LOCAL CALIBRATION  (v2.6)
+# =====================================================================
+def _centre(D, cc, cx):
+    """Centre a parallel_lin design [1, m, -x] on the pooled means (cc for m, cx for x): the columns
+    become [1, m - cc, -(x - cx)], so the intercept is the level at the pooled mean and the three
+    coefficients are far less correlated. Predictions are unchanged by the centring."""
+    Z = D.copy()
+    Z[:, 1] -= cc
+    Z[:, 2] += cx
+    return Z
+
+
+def _shrink_solve(Z, y, w, s2, P, mu):
+    """Gaussian-prior (empirical-Bayes) update of the coefficient vector:
+         beta = (Z'WZ / s2 + P)^-1 (Z'Wy / s2 + P mu)
+    P = prior precision matrix, mu = prior mean. A vague prior (P -> 0) gives weighted least squares
+    on the local data; a very tight prior (P -> infinity) returns mu."""
+    ZW = Z * w[:, None]
+    A = ZW.T @ Z / s2 + P
+    b = ZW.T @ y / s2 + P @ mu
+    return np.linalg.solve(A, b)
+
+
+def _borrow_keys(subs, metric):
+    """Systems eligible for block 13 -- exactly the eligibility rule of block 3b (study_transfer)."""
+    keys = []
+    for k, rs in subs.items():
+        vals = [r['m'][metric] for r in rs if not math.isnan(r['m'].get(metric, float('nan')))]
+        if len(vals) < MIN_ROWS or (max(vals) - min(vals)) == 0:
+            continue
+        if any(math.isnan(r['S_h']) for r in rs if not math.isnan(r['m'].get(metric, float('nan')))):
+            continue
+        keys.append(k)
+    return keys
+
+
+def borrow_vs_local(subs, mcols, store, make_figs=True):
+    print("\n" + "=" * 100)
+    print("13) BORROWING VERSUS LOCAL CALIBRATION  (leave-one-system-out; k random specimens of the held-out system)")
+    print("    borrowed   = the block-3b model (fitted on the other systems, Tobit for runouts); k = 0")
+    print("    level shift= borrowed coefficients, intercept moved by the mean residual of the k specimens")
+    print("    shrinkage  = all three coefficients re-estimated from the k specimens under a Gaussian prior")
+    print("                 (median and between-system variance of the other systems' own fits)")
+    print("    local only = three-parameter fit on the k specimens alone (k >= 3; exactly determined at k = 3)")
+    print("    local and shrinkage use FAILURES only; error = RMSE of log10 N on the remaining failures of the held-out system.")
+    metric = BORROW_METRIC
+    if metric not in mcols:
+        print("  (skipped: %s is not a column of the data file)" % metric)
+        return
+    keys = _borrow_keys(subs, metric)
+    if len(keys) < 4:
+        print("  (skipped: fewer than 4 eligible systems for %s)" % metric)
+        return
+    print("\n  [metric %s | stress basis: harmonised range at R=%.1f, normaliser %s | %d eligible systems: %s]"
+          % (metric, R_REF, BORROW_NORM, len(keys), ", ".join('%s %s' % k for k in keys)))
+
+    def run_variant(variant, exclude_dataset, vscale, methods):
+        rows = []
+        for ik, key in enumerate(keys):
+            others = [q for q in keys if q != key and (not exclude_dataset or q[0] != key[0])]
+            if len(others) < 3:
+                continue
+            pl = _pool_arrays(subs, others, metric, BORROW_NORM, 'harmonised', level='study')
+            if pl is None:
+                continue
+            y, x, m, w, g, c = pl
+            fb = fit_any(design('parallel_lin', m, x), y, w / w.mean(), c)     # identical call to block 3b
+            if fb is None:
+                continue
+            cc, cx = float(m.mean()), float(x.mean())
+            betas, s2s = [], []
+            for q in others:                                                   # each other system's own centred fit
+                _, yq, xq, mq, wq, _, cq = arrays(subs[q], metric, BORROW_NORM, 'harmonised')
+                if len(yq) < 6:
+                    continue
+                fq = fit_any(_centre(design('parallel_lin', mq, xq), cc, cx), yq, wq / wq.mean(), cq)
+                if fq is None or not np.all(np.isfinite(fq['coef'])):
+                    continue
+                betas.append(fq['coef']); s2s.append(float(fq['s2']))
+            if len(betas) < 3:
+                continue
+            B = np.array(betas)
+            mu = np.median(B, axis=0)
+            P = np.diag(1.0 / np.maximum(B.var(axis=0, ddof=1) * vscale, 1e-6))
+            s2 = float(np.mean(s2s))
+            _, ty, tx, tm, tw, _, tc = arrays(subs[key], metric, BORROW_NORM, 'harmonised')
+            U = np.where(~tc)[0]
+            if len(U) < 5:
+                continue
+            Dt = design('parallel_lin', tm, tx)
+            Zt = _centre(Dt, cc, cx)
+            e_full = np.full(len(ty), np.nan)
+            e_full[U] = (Dt[U] @ fb['coef']) - ty[U]
+            rm0 = math.sqrt(float(np.mean(e_full[U] ** 2)))
+            rows.append(dict(kind='per_system', variant=variant, vscale=vscale, held_out='%s %s' % key, k=0,
+                             method='borrowed', median_rmse=round(rm0, 4), p90_rmse=round(rm0, 4),
+                             n_eval=int(len(U)), n_valid_draws=1))
+            for kk in BORROW_KS:
+                if kk > len(U) - 3:
+                    continue
+                rng = np.random.default_rng(BORROW_SEED + 1000 * ik + 17 * kk + int(round(100 * vscale)))
+                res = {mm: [] for mm in methods}
+                for _ in range(BORROW_DRAWS):
+                    perm = rng.permutation(len(U))
+                    a, z = U[perm[:kk]], U[perm[kk:]]
+                    if 'level shift' in res:
+                        res['level shift'].append(math.sqrt(float(np.mean((e_full[z] - e_full[a].mean()) ** 2))))
+                    if 'shrinkage' in res:
+                        try:
+                            bb = _shrink_solve(Zt[a], ty[a], tw[a], s2, P, mu)
+                            res['shrinkage'].append(math.sqrt(float(np.mean((Zt[z] @ bb - ty[z]) ** 2))))
+                        except np.linalg.LinAlgError:
+                            pass
+                    if 'local only' in res and kk >= 3:
+                        sw = np.sqrt(tw[a])
+                        bl, _, rank, _ = np.linalg.lstsq(Zt[a] * sw[:, None], ty[a] * sw, rcond=None)
+                        if rank == 3:
+                            res['local only'].append(math.sqrt(float(np.mean((Zt[z] @ bl - ty[z]) ** 2))))
+                for mm, v in res.items():
+                    if v:
+                        rows.append(dict(kind='per_system', variant=variant, vscale=vscale, held_out='%s %s' % key, k=kk,
+                                         method=mm, median_rmse=round(float(np.median(v)), 4),
+                                         p90_rmse=round(float(np.quantile(v, 0.9)), 4), n_eval=int(len(U) - kk),
+                                         n_valid_draws=len(v)))
+        return rows
+
+    all_methods = ('level shift', 'shrinkage', 'local only')
+    main_rows = run_variant('leave system out', False, 1.0, all_methods)
+    ds_rows = run_variant('leave whole dataset out', True, 1.0, all_methods)
+    sens_rows = []
+    for vs in BORROW_VSCALES:
+        sens_rows += run_variant('leave system out, prior variance x%g' % vs, False, vs, ('shrinkage',))
+    store.extend(main_rows + ds_rows + sens_rows)
+    if not main_rows:
+        print("  (no usable system)")
+        return
+
+    def summarise(rows):
+        out = OrderedDict()
+        for r in rows:
+            out.setdefault((r['variant'], r['method'], r['k']), []).append((r['median_rmse'], r['p90_rmse']))
+        return OrderedDict((k, (float(np.median([a for a, _ in v])), float(np.median([b for _, b in v])), len(v)))
+                           for k, v in out.items())
+    S = summarise(main_rows + ds_rows + sens_rows)
+    for (variant, method, k), (med, p90, ns) in S.items():
+        store.append(dict(kind='summary_over_systems', variant=variant, method=method, k=k,
+                          median_rmse=round(med, 4), p90_rmse=round(p90, 4), n_systems=ns))
+
+    def cell(variant, method, k):
+        v = S.get((variant, method, k))
+        return "%5.3f %5.3f" % (v[0], v[1]) if v else "    -     - "
+    for variant in ('leave system out', 'leave whole dataset out'):
+        print("\n  %s -- median over systems of (median, 90th percentile) RMSE, log10 N" % variant)
+        b0 = S.get((variant, 'borrowed', 0))
+        if b0:
+            print("    k = 0 borrowed: median RMSE %.3f over %d systems" % (b0[0], b0[2]))
+        print("    %3s | %-11s | %-11s | %-11s" % ('k', 'level shift', 'shrinkage', 'local only'))
+        print("    %3s | %-11s | %-11s | %-11s" % ('', 'med   p90', 'med   p90', 'med   p90'))
+        for kk in BORROW_KS:
+            print("    %3d | %s | %s | %s" % (kk, cell(variant, 'level shift', kk), cell(variant, 'shrinkage', kk),
+                                           cell(variant, 'local only', kk)))
+    for vs in BORROW_VSCALES:
+        variant = 'leave system out, prior variance x%g' % vs
+        print("\n  shrinkage sensitivity, prior variances x%g (median RMSE): %s"
+              % (vs, "  ".join("k=%d: %s" % (kk, cell(variant, 'shrinkage', kk).split()[0]) for kk in BORROW_KS)))
+    print("\n  Per system at k = 5 (median RMSE over draws; borrowed = block-3b transfer RMSE):")
+    print("    %-26s %9s %9s %9s %9s" % ('held-out system', 'borrowed', 'level', 'shrinkage', 'local'))
+    per5 = OrderedDict()
+    for r in main_rows:
+        if r['k'] in (0, 5):
+            per5.setdefault(r['held_out'], {})[(r['method'], r['k'])] = r['median_rmse']
+    better = {3: [0, 0], 5: [0, 0], 8: [0, 0]}
+    for ho, dd in per5.items():
+        g = lambda mm, kk: ("%9.3f" % dd[(mm, kk)]) if (mm, kk) in dd else "        -"
+        print("    %-26s %s %s %s %s" % (ho, g('borrowed', 0), g('level shift', 5), g('shrinkage', 5), g('local only', 5)))
+    for kk in better:
+        pr = {}
+        for r in main_rows:
+            if r['k'] == kk and r['method'] in ('shrinkage', 'local only'):
+                pr.setdefault(r['held_out'], {})[r['method']] = r['median_rmse']
+        both = [d for d in pr.values() if len(d) == 2]
+        better[kk] = [sum(1 for d in both if d['shrinkage'] < d['local only']), len(both)]
+    print("\n  Systems in which shrinkage beats the local-only fit (median RMSE): %s"
+          % "; ".join("k=%d: %d of %d" % (kk, v[0], v[1]) for kk, v in better.items()))
+    print("  (interpretation: borrowed information is worth most when only a few local specimens exist. The result")
+    print("   describes these systems only; steel, geometry and laboratory vary together. Random draws are not a")
+    print("   designed test plan, and the shrinkage prior is a deliberately simple empirical-Bayes choice.)")
+    if not make_figs:
+        return
+    try:
+        plt = _fig_style(summary=True)
+    except ImportError:
+        print("\n(matplotlib missing -- figure skipped)")
+        return
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9))
+    colours = {'level shift': '#d95f02', 'shrinkage': '#1b9e77', 'local only': '#4c4c9d'}
+    labels = {'level shift': 'Borrowed, level shifted', 'shrinkage': 'Borrowed + local (shrinkage)',
+              'local only': 'Local only'}
+    b0 = S.get(('leave system out', 'borrowed', 0))
+    for ax, idx, title in ((axes[0], 0, '(a) Typical error'), (axes[1], 1, '(b) Bad-case error (90th percentile)')):
+        if b0:
+            ax.axhline(b0[idx], color='0.5', ls=':', lw=1.0, label='Borrowed, no local test')
+        for mm in all_methods:
+            ks = [kk for kk in BORROW_KS if ('leave system out', mm, kk) in S]
+            if ks:
+                ax.plot(ks, [S[('leave system out', mm, kk)][idx] for kk in ks], 'o-', color=colours[mm], ms=3.5,
+                        lw=1.4, label=labels[mm])
+        ax.set_xlabel('Local specimens used, $k$')
+        ax.set_ylabel('RMSE on remaining specimens ($\\log_{10}N$)')
+        ax.set_title(title, fontsize=8)
+        ax.set_xticks(list(BORROW_KS))
+        ax.set_ylim(bottom=0)
+        ax.grid(alpha=0.25, lw=0.4)
+    axes[0].legend(fontsize=6.5, frameon=False, loc='upper right')
+    fig.tight_layout()
+    _fig_save(fig, 'fig_borrow_vs_local')
+    print("\n  figure saved: Figures/fig_borrow_vs_local.png/.pdf")
+
+
+# =====================================================================
 # SELF-TEST
 # =====================================================================
 def selftest():
@@ -2838,6 +3080,26 @@ def selftest():
         f = wls(X[keep], yy[keep], w[keep]); es.append(float(X[i] @ f['coef'] - yy[i]))
     brute = math.sqrt(float(np.mean(np.square(es))))
     chk("LOO (hat-matrix) = brute-force LOO", abs(fast - brute) < 1e-6, "(%.5f vs %.5f)" % (fast, brute))
+    # 4) block 13: shrinkage update limits (vague prior = local weighted least squares; tight prior = prior mean)
+    rg = np.random.default_rng(11)
+    Zs = np.column_stack([np.ones(12), rg.normal(size=12), rg.normal(size=12)])
+    ys = Zs @ np.array([5.0, -0.5, 2.0]) + rg.normal(0, 0.05, 12)
+    ws, mu0 = np.ones(12), np.array([1.0, 1.0, 1.0])
+    b_loose = _shrink_solve(Zs, ys, ws, 0.01, np.eye(3) * 1e-10, mu0)
+    b_ols = np.linalg.lstsq(Zs, ys, rcond=None)[0]
+    chk("shrinkage with a vague prior equals local least squares", np.allclose(b_loose, b_ols, atol=1e-4),
+        "(max diff %.2e)" % float(np.abs(b_loose - b_ols).max()))
+    b_tight = _shrink_solve(Zs, ys, ws, 0.01, np.eye(3) * 1e10, mu0)
+    chk("shrinkage with a very tight prior returns the prior mean", np.allclose(b_tight, mu0, atol=1e-3),
+        "(max diff %.2e)" % float(np.abs(b_tight - mu0).max()))
+    # 5) block 13: centring changes the coefficients but not the predictions
+    mm_, xx_ = rg.uniform(0, 3, 30), rg.uniform(2.0, 2.6, 30)
+    yy_ = 15 - 0.4 * mm_ - 4.0 * xx_ + rg.normal(0, 0.05, 30)
+    D_ = design('parallel_lin', mm_, xx_)
+    Zc_ = _centre(D_, float(mm_.mean()), float(xx_.mean()))
+    p1 = D_ @ np.linalg.lstsq(D_, yy_, rcond=None)[0]
+    p2 = Zc_ @ np.linalg.lstsq(Zc_, yy_, rcond=None)[0]
+    chk("centring leaves the fitted values unchanged", np.allclose(p1, p2, atol=1e-8), "(max diff %.2e)" % float(np.abs(p1 - p2).max()))
     print("SELF-TEST %s" % ("PASSED" if ok_all else "FAILED"))
     return ok_all
 
@@ -2876,6 +3138,9 @@ def main():
     print("    with the within-study LOGO reference to separate study-to-study variability from the")
     print("    corrosion-level effect.")
     study_transfer(subs, mcols, transfer_out)
+    borrow_out = []
+    if '--skip-borrow' not in argv:
+        borrow_vs_local(subs, mcols, borrow_out, make_figs=('--no-figs' not in argv))
     base_metal_block(subs, mcols, base_out)
     print("\n" + "=" * 100)
     print("5) DUPLICATION AUDIT  (cleaned vs uncleaned pooled fits for the duplication-flagged rows)")
@@ -2896,6 +3161,11 @@ def main():
     write_csv('%s_eq_check.csv' % OUT_PREFIX, eq_out)
     write_csv('%s_cross_grade.csv' % OUT_PREFIX, cg_out + base_out)
     write_csv('%s_transfer.csv' % OUT_PREFIX, transfer_out)
+    write_csv('%s_borrow_vs_local.csv' % OUT_PREFIX, borrow_out)
+    if STRESS_RULE_ON and _STRESS_DESIGN_DROPS:
+        write_csv('%s_stress_rule.csv' % OUT_PREFIX,
+                  [dict(dataset=d[0], steel=d[1], entries=d[2], reason=d[3], min_levels=MIN_STRESS_LEVELS,
+                        min_span=MIN_STRESS_SPAN, level_tolerance=STRESS_LEVEL_TOL) for d in _STRESS_DESIGN_DROPS])
     write_csv('%s_duplication_inflation.csv' % OUT_PREFIX, dup_out)
     write_csv('%s_scarce_data.csv' % OUT_PREFIX, scarce_out)
     write_csv('%s_scatter.csv' % OUT_PREFIX, scatter_out)
