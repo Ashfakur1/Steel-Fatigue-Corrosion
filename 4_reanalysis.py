@@ -4,7 +4,7 @@
                    round-3 revision extras formerly in the separate 5_revision_extras.py,
                    so that the whole re-analysis lives in one script)
 ============================
-FILE CHECK: v2.6 (2026-12-24). This line (line 7) must start with "FILE CHECK".
+FILE CHECK: v2.6 (2026-12-25). This line (line 7) must start with "FILE CHECK".
 If python throws a SyntaxError mentioning non-English text near the top, you are running a
 stale copy -- replace it with this file.
 CHANGELOG v2.6 (additions only; every number of v2.5 is unchanged by a normal run):
@@ -18,6 +18,10 @@ CHANGELOG v2.6 (additions only; every number of v2.5 is unchanged by a normal ru
   (2) Results/reanalysis_stress_rule.csv lists the systems the stress-design rule drops, with the
       reason and the thresholds, so the paper can report them without copying from the console.
   (3) --selftest gains three checks for the shrinkage update and the centring used by block 13.
+  (4) Figure fix for block 13: the figure uses the file's constrained layout, so the extra tight_layout()
+      call is removed (it raised a UserWarning and clipped the y-axis label); shorter y label, legend
+      placed below the panels. New flag --borrow-only: reload the data, run block 13 alone, rewrite
+      Results/reanalysis_borrow_vs_local.csv and the figure (all other outputs are left untouched).
 CHANGELOG v2.5 (corrections to v2.4; all downstream numbers are recomputed by a normal run):
   (1) STRESS-DESIGN RULE: distinct stress levels are now counted with a 2 % clustering tolerance
       (STRESS_LEVEL_TOL). v2.4 rounded to 3 decimals, so Xu2013 (117.00 vs 116.98 MPa ...) counted
@@ -107,6 +111,7 @@ Run:
     python 4_reanalysis.py --harmonise         # + cross-material pairs
     python 4_reanalysis.py --skip-extras2      # skip blocks 10-12 (scatter / decomposition / pit pilot)
     python 4_reanalysis.py --skip-borrow       # skip block 13 (borrowing versus local calibration)
+    python 4_reanalysis.py --borrow-only       # run ONLY block 13 (and rewrite its CSV and figure)
     python 4_reanalysis.py --no-stress-rule    # sensitivity: run without the v2.4/v2.5 stress-design rule
     python 4_reanalysis.py --selftest          # verify the code itself (Tobit, Goodman, LOO)
     python reanalysis.py --data my.csv --include-all --include-low-branch --drop-runouts --no-figs
@@ -3010,7 +3015,7 @@ def borrow_vs_local(subs, mcols, store, make_figs=True):
     except ImportError:
         print("\n(matplotlib missing -- figure skipped)")
         return
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9))
+    fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.3))
     colours = {'level shift': '#d95f02', 'shrinkage': '#1b9e77', 'local only': '#4c4c9d'}
     labels = {'level shift': 'Borrowed, level shifted', 'shrinkage': 'Borrowed + local (shrinkage)',
               'local only': 'Local only'}
@@ -3024,13 +3029,16 @@ def borrow_vs_local(subs, mcols, store, make_figs=True):
                 ax.plot(ks, [S[('leave system out', mm, kk)][idx] for kk in ks], 'o-', color=colours[mm], ms=3.5,
                         lw=1.4, label=labels[mm])
         ax.set_xlabel('Local specimens used, $k$')
-        ax.set_ylabel('RMSE on remaining specimens ($\\log_{10}N$)')
+        ax.set_ylabel('RMSE ($\\log_{10}N$)')
         ax.set_title(title, fontsize=8)
         ax.set_xticks(list(BORROW_KS))
         ax.set_ylim(bottom=0)
         ax.grid(alpha=0.25, lw=0.4)
-    axes[0].legend(fontsize=6.5, frameon=False, loc='upper right')
-    fig.tight_layout()
+    hs, ls = axes[0].get_legend_handles_labels()
+    try:
+        fig.legend(hs, ls, loc='outside lower center', ncol=4, frameon=False, fontsize=7)
+    except ValueError:                      # older matplotlib without 'outside' placement
+        axes[0].legend(hs, ls, fontsize=6.5, frameon=False, loc='upper right')
     _fig_save(fig, 'fig_borrow_vs_local')
     print("\n  figure saved: Figures/fig_borrow_vs_local.png/.pdf")
 
@@ -3127,6 +3135,11 @@ def main():
     rows, mcols, skipped = load_rows(path, include_all, exclude_fn, drop_ro, inc_low)
     subs = subsets(rows)
     data_summary(rows, mcols, skipped, path)
+    if '--borrow-only' in argv:
+        borrow_only_out = []
+        borrow_vs_local(subs, mcols, borrow_only_out, make_figs=('--no-figs' not in argv))
+        write_csv('%s_borrow_vs_local.csv' % OUT_PREFIX, borrow_only_out)
+        return
     provenance_check(path)
     models_out, eq_out, cg_out, base_out, transfer_out, dup_out, scarce_out = [], [], [], [], [], [], []
     chosen = model_selection(subs, mcols, models_out)
